@@ -1,0 +1,5 @@
+/build.sh -text
+/docs/*.pdf -text
+/LICENSE* -text
+/README.JAVASE -text
+/Lizenzen/** -text
